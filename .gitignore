@@ -1,0 +1,8 @@
+# Git ignore file
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+env/
+# Skill store specific ignores
+.skill_store/
